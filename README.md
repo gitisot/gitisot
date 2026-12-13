@@ -1,6 +1,6 @@
 # Hi, I'm gitisot 👋
 
-I'm a student developer interested in AI-assisted software development, automation, and open-source software.
+I'm a Turkish student developer interested in AI-assisted software development, automation, and open-source software.
 
 I enjoy building useful applications, exploring new technologies, and improving software through testing and code reviews.
 
